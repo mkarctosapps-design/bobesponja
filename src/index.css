@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-spongebob {
+    font-family: 'Luckiest Guy', cursive, sans-serif;
+    letter-spacing: 0.05em;
+  }
+  .font-cartoon {
+    font-family: 'Fredoka', sans-serif;
+  }
+  .spongebob-text-shadow {
+    text-shadow: 2px 2px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000, 0px 4px 8px rgba(0,0,0,0.6);
+  }
+}

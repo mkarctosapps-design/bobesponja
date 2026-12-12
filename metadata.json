@@ -1,0 +1,6 @@
+{
+  "name": "SecureRemote - Suporte Remoto com Consentimento",
+  "description": "Aplicativo web de compartilhamento remoto de câmera e tela com consentimento explícito e seguro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
